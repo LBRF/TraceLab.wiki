@@ -19,7 +19,7 @@ The second component of the condition identifier specifies the type of feedback 
 
 There are two types of feedback given for tracings in TraceLab: *drawing feedback*, which means that participants can see the line of their tracing while they trace, and *results feedback*, which means that at the end of each trial, participants are shown how accurate their tracing was by overlaying tt on top of the actual shape they were asked to trace. The condition identifier specifies which types of feedback (if any) you want a given participant to have:
 
-Value | Outcome
+Option | Meaning
 --- | -----------
 `VR	` | Participant is given both drawing feedback and results feedback.
 `V`/`VX` | Participant is only given drawing feedback, with no comparison of tracings to target shapes post-trial.
@@ -41,7 +41,7 @@ The only restriction on this number is that it must be a non-zero integer (e.g. 
 
 To illustrate the information above, here are some example condifition identifiers, along with a quick explanation of what they mean.
 
-Example | Explanation
+&nbsp;&nbsp;Example&nbsp;&nbsp; | Explanation
 --- | ---
 `PP-VR-03` | Specifies that the participant will complete three sessions of physical trials (unless an alternate trial type for the last session is chosen) and receive both types of feedback.
 `MI-VX-02` | Specifies that the participant will complete two sessions of motor imagery trials, and that any physical trials the participant completes will give only immediate drawing feedback.
